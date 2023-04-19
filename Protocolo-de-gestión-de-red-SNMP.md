@@ -9,3 +9,5 @@ el propio sistema operativo y sus servicios esenciales.
 􀀂 Registro de Seguridad: muestra los registros de éxito y de fracaso de los
 servicios auditados, es decir, cuando un usuario intenta acceder a un recurso
 auditado y se le concede (éxito) o se le deniega (fracaso) el acceso.
+
+![image](https://user-images.githubusercontent.com/103190346/233007596-35114efe-3abe-4b96-8fc7-4c8f57d8d5b3.png)
